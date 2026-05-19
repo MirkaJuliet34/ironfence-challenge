@@ -12,7 +12,7 @@ A solução utiliza processamento analítico e visualizações para apoiar ident
 
 Vídeo explicativo do projeto:
 
-(https://drive.google.com/drive/u/0/home)
+(https://drive.google.com/file/d/1A0Sw2QfU3E3jTTAeE9kK2EMTlIjDl-_D/view?usp=sharing)
 
 > Caso o vídeo esteja armazenado no Google Drive, inserir o link compartilhável.
 
