@@ -1,0 +1,991 @@
+
+
+<html>
+
+<head>
+
+<title>
+Relatório CEAP
+</title>
+
+<style>
+
+html {
+scroll-behavior:smooth;
+}
+
+body {
+
+font-family:Arial,sans-serif;
+padding:40px;
+background:#edf2f7;
+max-width:1200px;
+margin:auto;
+
+}
+
+.menu{
+
+position:sticky;
+top:10px;
+background:white;
+padding:15px;
+margin-bottom:25px;
+border-radius:12px;
+
+display:flex;
+gap:20px;
+
+flex-wrap:wrap;
+
+box-shadow:
+0 4px 12px rgba(0,0,0,.08);
+
+z-index:999;
+
+}
+
+.menu a{
+
+text-decoration:none;
+font-weight:bold;
+color:#2563eb;
+
+}
+
+.cards{
+
+display:flex;
+gap:20px;
+margin-bottom:25px;
+flex-wrap:wrap;
+
+}
+
+.mini-card{
+
+background:white;
+padding:20px;
+border-radius:12px;
+flex:1;
+min-width:180px;
+text-align:center;
+
+box-shadow:
+0 4px 12px rgba(0,0,0,.08);
+
+}
+
+.mini-card h3{
+
+font-size:32px;
+margin:0;
+color:#2563eb;
+
+}
+
+.card {
+
+background:white;
+padding:25px;
+margin-bottom:25px;
+border-radius:16px;
+
+box-shadow:
+0 4px 12px rgba(0,0,0,.08);
+
+}
+
+.alerta{
+
+padding:15px;
+border-radius:12px;
+margin-bottom:12px;
+font-weight:bold;
+color:white;
+background:#dbeafe;
+border-left:6px solid #2563eb;
+color:#1e293b;
+font-weight:normal;
+
+}
+
+.vermelho{background:#dc2626;}
+.laranja{background:#f59e0b;}
+.verde{background:#16a34a;}
+
+.grafico-container{
+
+width:100%;
+overflow:hidden;
+padding:10px;
+
+}
+
+.grafico-frame{
+
+width:100%;
+height:500px;
+border:none;
+border-radius:12px;
+background:white;
+
+}
+
+.table-container{
+
+overflow-x:auto;
+
+}
+
+table{
+
+width:100%;
+border-collapse:collapse;
+
+}
+
+th{
+
+background:#2563eb;
+color:white;
+padding:12px;
+
+}
+
+td{
+
+padding:10px;
+border-bottom:1px solid #ddd;
+
+}
+
+tr:nth-child(even){
+background:#f8fafc;
+}
+
+.barra{
+
+background:#ddd;
+height:12px;
+border-radius:50px;
+overflow:hidden;
+
+}
+
+.preenchimento{
+
+height:100%;
+
+}
+
+.footer{
+
+text-align:center;
+padding:20px;
+color:#666;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="menu">
+
+<a href="#objetivo">Objetivo</a>
+<a href="#fornecedores">Fornecedores</a>
+<a href="#padroes">Recorrência</a>
+<a href="#outliers">Outliers</a>
+<a href="#risco">Risco</a>
+<a href="#graficos">Gráficos</a>
+<a href="#conclusao">Conclusão</a>
+
+</div>
+
+<h1>
+Relatório Investigativo CEAP
+</h1>
+
+<p>
+Gerado em:
+2026-05-17 23:07:07.798005
+</p>
+
+
+
+<div class="cards">
+
+<div class="mini-card">
+<h3>5048</h3>
+<p>Registros</p>
+</div>
+
+<div class="mini-card">
+<h3>30</h3>
+<p>Fornecedores</p>
+</div>
+
+<div class="mini-card">
+<h3>215</h3>
+<p>Maior score</p>
+</div>
+
+<div class="mini-card">
+<h3>2023-2024</h3>
+<p>Período</p>
+</div>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+🏆 Prioridade Investigativa
+</h2>
+
+<ol style="
+line-height:2;
+font-size:18px;
+">
+
+<li>
+🥇 TAM
+(215.30)
+</li>
+
+<li>
+🥈 UBER DO BRASIL TECNOLOGIA LTDA
+(80.43)
+</li>
+
+<li>
+🥉 GOL
+(72.46)
+</li>
+
+<li>
+4º AZUL
+(69.82)
+</li>
+
+<li>
+5º POSTO DE GASOLINA  CACULINHA LTDA
+(46.10)
+</li>
+
+</ol>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+🧠 Resumo Inteligente
+</h2>
+
+<p>
+
+O fornecedor
+<b>TAM</b>
+
+lidera a análise com score
+
+<b>
+215.30
+</b>
+
+</p>
+
+<p>
+
+Foram identificados
+
+<b>
+4
+</b>
+
+fornecedores classificados
+como risco elevado.
+
+</p>
+
+<p>
+
+O maior valor médio encontrado foi:
+
+<b>
+R$ 12571.43
+</b>
+
+associado ao fornecedor:
+
+<b>
+NO MDR PROPAGANDA LTDA ME
+</b>
+
+</p>
+
+<p>
+
+A combinação entre frequência,
+recorrência e valores extremos
+sugere prioridades para análise.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+🧠 Achados Automáticos
+</h2>
+
+<ul>
+
+
+<li>
+🚨 TAM
+concentra 715 registros
+e lidera o score investigativo.
+</li>
+
+<li>
+📈 MATARAZZO AUDIO VISUAL LTDA
+possui média de R$
+18975.00
+por transação.
+</li>
+
+<li>
+🔎 Foram encontrados
+4
+fornecedores classificados
+como risco elevado.
+</li>
+
+
+</ul>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+Explicação automática dos riscos
+</h2>
+
+
+
+    <div class="alerta azul">
+
+    <b>🔎 TAM</b><br>
+
+    alta frequência (715 registros) • score crítico (215)
+
+    </div>
+
+    
+
+    <div class="alerta azul">
+
+    <b>🔎 UBER DO BRASIL TECNOLOGIA LTDA</b><br>
+
+    alta frequência (268 registros)
+
+    </div>
+
+    
+
+    <div class="alerta azul">
+
+    <b>🔎 GOL</b><br>
+
+    alta frequência (239 registros)
+
+    </div>
+
+    
+
+    <div class="alerta azul">
+
+    <b>🔎 AZUL</b><br>
+
+    alta frequência (230 registros)
+
+    </div>
+
+    
+
+    <div class="alerta azul">
+
+    <b>🔎 POSTO DE GASOLINA  CACULINHA LTDA</b><br>
+
+    alta frequência (153 registros)
+
+    </div>
+
+    
+
+</div>
+
+<div class="card">
+
+<h2>
+🚨 Alertas Automáticos
+</h2>
+
+
+        <div class="alerta vermelho">
+        🚨 TAM
+
+        possui risco crítico
+
+        (215.30)
+
+        </div>
+        
+        <div class="alerta laranja">
+
+        ⚠️ UBER DO BRASIL TECNOLOGIA LTDA
+
+        apresenta risco elevado
+
+        (80.43)
+
+        </div>
+        
+        <div class="alerta laranja">
+
+        ⚠️ GOL
+
+        apresenta risco elevado
+
+        (72.46)
+
+        </div>
+        
+        <div class="alerta laranja">
+
+        ⚠️ AZUL
+
+        apresenta risco elevado
+
+        (69.82)
+
+        </div>
+        
+        <div class="alerta verde">
+
+        ℹ️ POSTO DE GASOLINA  CACULINHA LTDA
+
+        requer acompanhamento
+
+        </div>
+        
+
+</div>
+
+<div class="card" id="objetivo">
+
+<h2>Objetivo</h2>
+
+<p>
+
+Identificar padrões relevantes
+em despesas parlamentares.
+
+</p>
+
+</div>
+
+<div class="card" id="fornecedores">
+
+<h2>Top fornecedores</h2>
+
+<div class="table-container">
+<table border="1" class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>FORNECEDOR</th>
+      <th>qtd</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TAM</td>
+      <td>715</td>
+    </tr>
+    <tr>
+      <td>UBER DO BRASIL TECNOLOGIA LTDA</td>
+      <td>268</td>
+    </tr>
+    <tr>
+      <td>GOL</td>
+      <td>239</td>
+    </tr>
+    <tr>
+      <td>AZUL</td>
+      <td>230</td>
+    </tr>
+    <tr>
+      <td>POSTO DE GASOLINA&nbsp;&nbsp;CACULINHA LTDA</td>
+      <td>153</td>
+    </tr>
+    <tr>
+      <td>RAMAL</td>
+      <td>109</td>
+    </tr>
+    <tr>
+      <td>CELULAR FUNCIONAL</td>
+      <td>76</td>
+    </tr>
+    <tr>
+      <td>031&nbsp;&nbsp;302 NORTE&nbsp;&nbsp;CASCOL COMBUSTIVEIS PARA VEICULOS LTDA</td>
+      <td>61</td>
+    </tr>
+    <tr>
+      <td>COMERCIAL AMAZONIA 02 DE PETROLEO EIRELI</td>
+      <td>42</td>
+    </tr>
+    <tr>
+      <td>TXI LEGAL</td>
+      <td>35</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+</div>
+
+<div class="card" id="padroes">
+
+<h2>Pagamentos recorrentes</h2>
+
+<div class="table-container">
+<table border="1" class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>FORNECEDOR</th>
+      <th>VALORLIQUIDO</th>
+      <th>qtd</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TAM</td>
+      <td>1367.51</td>
+      <td>57</td>
+    </tr>
+    <tr>
+      <td>TAM</td>
+      <td>1366.37</td>
+      <td>41</td>
+    </tr>
+    <tr>
+      <td>TAM</td>
+      <td>75.00</td>
+      <td>19</td>
+    </tr>
+    <tr>
+      <td>TAM</td>
+      <td>1469.95</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>POSTO DE GASOLINA&nbsp;&nbsp;CACULINHA LTDA</td>
+      <td>200.00</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>BROAD BRASIL LTDA</td>
+      <td>650.00</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>TAM</td>
+      <td>1384.57</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>CELULAR FUNCIONAL</td>
+      <td>107.29</td>
+      <td>14</td>
+    </tr>
+    <tr>
+      <td>SCM PARTICIPAES SA</td>
+      <td>1614.00</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>LUIS FERNANDO BARONE LEITE</td>
+      <td>784.00</td>
+      <td>12</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+</div>
+
+<div class="card" id="outliers">
+
+<h2>Outliers</h2>
+
+<div class="table-container">
+<table border="1" class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>FORNECEDOR</th>
+      <th>media</th>
+      <th>maior</th>
+      <th>qtd</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NO MDR PROPAGANDA LTDA ME</td>
+      <td>12571.428571</td>
+      <td>22000.0</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>MATARAZZO AUDIO VISUAL LTDA</td>
+      <td>18975.000000</td>
+      <td>18975.0</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>MQF PRODUES LTDA</td>
+      <td>18000.000000</td>
+      <td>18000.0</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>AGNCIA BRANDING MARKETING DIRETO LTDA</td>
+      <td>8931.944444</td>
+      <td>15187.5</td>
+      <td>27</td>
+    </tr>
+    <tr>
+      <td>DOANNYTUR AGNCIA DE VIAGENS</td>
+      <td>11304.333333</td>
+      <td>12713.0</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>LEANDRA PIMENTEL DE MORAIS BRITO</td>
+      <td>4715.454545</td>
+      <td>12250.0</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <td>LOCADORA DE VEI STA T EIRELI</td>
+      <td>12000.000000</td>
+      <td>12000.0</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <td>MILHOMEM&nbsp;&nbsp;CARDOSO LTDA&nbsp;&nbsp;ME</td>
+      <td>11766.666667</td>
+      <td>11800.0</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>RIVALENO CARDOSO DE JESUS FILHO</td>
+      <td>9000.000000</td>
+      <td>9000.0</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>INCOMUM ASSESSORIA DE COMUNICAO LTDA</td>
+      <td>8000.000000</td>
+      <td>8000.0</td>
+      <td>12</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+</div>
+
+<div class="card" id="risco">
+
+<h2>Risco Investigativo</h2>
+
+<p>
+Priorização baseada em score composto.
+</p>
+
+<div class="table-container">
+<table border="1" class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>FORNECEDOR</th>
+      <th>qtd</th>
+      <th>media</th>
+      <th>maior</th>
+      <th>score_risco</th>
+      <th>RISCO</th>
+      <th>MOTIVO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TAM</td>
+      <td>715</td>
+      <td>797.08</td>
+      <td>3658.47</td>
+      <td>215.30</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#ef4444; width:100.0%"></div></div></td>
+      <td>Alta frequência</td>
+    </tr>
+    <tr>
+      <td>UBER DO BRASIL TECNOLOGIA LTDA</td>
+      <td>268</td>
+      <td>32.34</td>
+      <td>120.84</td>
+      <td>80.43</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#f59e0b; width:37.35717603344171%"></div></div></td>
+      <td>Alta frequência</td>
+    </tr>
+    <tr>
+      <td>GOL</td>
+      <td>239</td>
+      <td>759.99</td>
+      <td>3096.77</td>
+      <td>72.46</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#f59e0b; width:33.655364607524376%"></div></div></td>
+      <td>Alta frequência</td>
+    </tr>
+    <tr>
+      <td>AZUL</td>
+      <td>230</td>
+      <td>815.42</td>
+      <td>2865.16</td>
+      <td>69.82</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#f59e0b; width:32.429168601950764%"></div></div></td>
+      <td>Alta frequência</td>
+    </tr>
+    <tr>
+      <td>POSTO DE GASOLINA&nbsp;&nbsp;CACULINHA LTDA</td>
+      <td>153</td>
+      <td>204.43</td>
+      <td>352.69</td>
+      <td>46.10</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#22c55e; width:21.411983279145378%"></div></div></td>
+      <td>Alta frequência</td>
+    </tr>
+    <tr>
+      <td>RAMAL</td>
+      <td>109</td>
+      <td>3.64</td>
+      <td>27.50</td>
+      <td>32.70</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#22c55e; width:15.188109614491408%"></div></div></td>
+      <td>Alta frequência</td>
+    </tr>
+    <tr>
+      <td>CELULAR FUNCIONAL</td>
+      <td>76</td>
+      <td>195.88</td>
+      <td>699.06</td>
+      <td>23.00</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#22c55e; width:10.682768230376219%"></div></div></td>
+      <td>Comportamento esperado</td>
+    </tr>
+    <tr>
+      <td>MATARAZZO AUDIO VISUAL LTDA</td>
+      <td>9</td>
+      <td>18975.00</td>
+      <td>18975.00</td>
+      <td>21.68</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#22c55e; width:10.069670227589409%"></div></div></td>
+      <td>Valor médio elevado • Despesa extrema</td>
+    </tr>
+    <tr>
+      <td>MQF PRODUES LTDA</td>
+      <td>9</td>
+      <td>18000.00</td>
+      <td>18000.00</td>
+      <td>20.70</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#22c55e; width:9.614491407338596%"></div></div></td>
+      <td>Valor médio elevado • Despesa extrema</td>
+    </tr>
+    <tr>
+      <td>031&nbsp;&nbsp;302 NORTE&nbsp;&nbsp;CASCOL COMBUSTIVEIS PARA VEICULOS LTDA</td>
+      <td>61</td>
+      <td>322.86</td>
+      <td>473.83</td>
+      <td>18.62</td>
+      <td><div class="barra"><div class="preenchimento" style="background:#22c55e; width:8.648397584765444%"></div></div></td>
+      <td>Comportamento esperado</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+</div>
+
+<div class="card" id="graficos">
+
+<h2>Visualização Investigativa</h2>
+
+
+<div class="grafico-container">
+
+<iframe
+src="./grafico_fornecedores.html"
+class="grafico-frame">
+</iframe>
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+<h2>Mapa de Risco Investigativo</h2>
+
+
+<div class="grafico-container">
+
+<iframe
+src="./grafico_risco.html"
+class="grafico-frame">
+</iframe>
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+<h2>
+Linha do Tempo Investigativa
+</h2>
+
+<p>
+Evolução temporal dos registros identificados.
+</p>
+
+
+<div class="grafico-container">
+
+<iframe
+src="grafico_timeline.html"
+class="grafico-frame">
+</iframe>
+
+</div>
+
+
+</div>
+
+
+<div class="card">
+
+<h2>
+Rede Investigativa
+</h2>
+
+<p>
+Conexões entre parlamentares e fornecedores.
+</p>
+
+
+<div class="grafico-container">
+
+<iframe
+src="./grafico_network.html"
+class="grafico-frame">
+</iframe>
+
+</div>
+
+
+</div>
+
+
+<div class="card" id="conclusao">
+
+
+
+<h2>Conclusão Investigativa</h2>
+
+<p>
+A análise identificou padrões
+estatísticos relevantes.
+</p>
+
+<ul>
+
+<li>Concentração em determinados fornecedores</li>
+
+<li>Pagamentos recorrentes semelhantes</li>
+
+<li>Valores acima do padrão esperado</li>
+
+<li>Possíveis falsos positivos administrativos</li>
+
+</ul>
+
+<p>
+
+Os resultados não representam
+prova de irregularidade.
+
+Funcionam como mecanismo
+de priorização investigativa.
+
+</p>
+
+<p>
+
+Evoluções futuras:
+
+</p>
+
+<ul>
+
+<li>Score composto avançado</li>
+
+<li>Resolução automática de entidades</li>
+
+<li>Workflow investigativo</li>
+
+<li>Dashboard em tempo real</li>
+
+</ul>
+
+
+
+</div>
+
+<div class="footer">
+
+Projeto investigativo CEAP • IronFence Challenge
+
+</div>
+
+</body>
+</html>
