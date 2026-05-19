@@ -12,7 +12,7 @@ A solução utiliza processamento analítico e visualizações para apoiar ident
 
 Vídeo explicativo do projeto:
 
-[INSERIR LINK DO VÍDEO AQUI]
+(https://drive.google.com/drive/u/0/home)
 
 > Caso o vídeo esteja armazenado no Google Drive, inserir o link compartilhável.
 
@@ -157,21 +157,3 @@ As sugestões recebidas passaram por validação, adaptação e curadoria antes 
 - workflow investigativo
 - detecção automática de padrões complexos
 
-## Demonstração em vídeo
-
-Vídeo explicativo do desafio contendo:
-
-- construção da solução e decisões técnicas
-- processamento e estruturação dos dados
-- uso e curadoria de ferramentas de apoio
-- principais achados identificados
-- interpretação dos resultados
-- possíveis evoluções do produto
-
-A gravação está disponível em:
-
-➡️ [Assistir vídeo da apresentação]
-
-(https://drive.google.com/drive/u/0/home)
-
-Caso o GitHub não permita armazenar o arquivo localmente devido ao limite de tamanho, o vídeo foi hospedado externamente conforme orientação do desafio.
